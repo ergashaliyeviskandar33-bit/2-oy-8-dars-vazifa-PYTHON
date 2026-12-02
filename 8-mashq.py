@@ -1,0 +1,10 @@
+nomi = input("Kompyuter nomi: ")
+ram = int(input("RAM hajmi (GB): "))
+ssd = int(input("SSD hajmi (GB): "))
+chastota = float(input("Protsessor chastotasi (GHz): "))
+
+print("\n--- Kompyuter konfiguratsiyasi ---")
+print(f"Kompyuter nomi: {nomi} -> {type(nomi)}")
+print(f"RAM hajmi: {ram} GB -> {type(ram)}")
+print(f"SSD hajmi: {ssd} GB -> {type(ssd)}")
+print(f"Protsessor chastotasi: {chastota} GHz -> {type(chastota)}")
